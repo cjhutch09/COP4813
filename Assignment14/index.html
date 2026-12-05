@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assignment 14</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main class="app-shell">
+  <header class="page-header">
+    <h1>Word <span>Jumble</span></h1>
+    <p class="subtitle"></p>
+  </header>
+  <section class="game-card">
+    <div class="stats-row" aria-live="polite">
+      <div class="stat"><span class="stat-label">SCORE</span><strong id="score">0</strong></div>
+      <div class="stat"><span class="stat-label">LIVES</span><strong><span id="lives">3</span><span class="lives-total"> / 3</span></strong></div>
+    </div>
+    <div class="word-panel">
+      <div id="wordDisplay" class="word-display"></div>
+      <p id="statusMessage" class="status-message" aria-live="polite">Tap the highlighted letters in the word to spell the missing word</p>
+    </div>
+    <div id="playArea" class="play-area"></div>
+    <div class="game-footer">
+      <button id="restartButton" class="restart-button" type="button">Restart game</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>
